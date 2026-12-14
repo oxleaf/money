@@ -6,7 +6,11 @@ Exact money for Rust, used by Oxleaf Commerce (`oxleaf/commerce`). Write code an
   caret requirements of the locked version written in full (`1.43.0`), and `Cargo.lock` is
   committed.
 - **Versions:** its own version line, independent of commerce's.
-- `rust-best-practices` (Apollo GraphQL) applies to all code.
+- **Skills:** `.agents/skills/<name>/` is the source and `.claude/skills/<name>` links to it, one
+  link per skill, pinned in `skills-lock.json`. `npx skills install --no-telemetry` restores them,
+  `npx skills update --no-telemetry` updates them.
+  - `git-conventions` (from `oxleaf/skills`): branches, commits and pull requests.
+  - `rust-best-practices` (Apollo GraphQL): applies to all code.
 
 ## Checks
 
