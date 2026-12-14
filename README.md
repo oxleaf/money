@@ -16,6 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/oxleaf/money/actions/workflows/ci.yml"><img src="https://github.com/oxleaf/money/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://crates.io/crates/oxleaf-money"><img src="https://img.shields.io/crates/v/oxleaf-money?label=crates.io&color=A9481E" alt="crates.io version"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-4A2416" alt="MIT license"></a>
 </p>
 
@@ -64,11 +65,9 @@ python3 -I scripts/iso4217.py list-one.xml > src/currency_table.rs
 
 ## Installing
 
-The first alpha is a git tag; crates.io follows with the next one:
-
 ```toml
 [dependencies]
-oxleaf-money = { git = "https://github.com/oxleaf/money", tag = "v0.1.0-alpha.1" }
+oxleaf-money = "0.1.0-alpha.2"
 ```
 
 ## Status
