@@ -18,7 +18,7 @@ serde = { version = "1.0.230", features = ["derive"] }
 thiserror = "2.0.21"
 
 [dev-dependencies]
-serde_json = "1.0.154"
+serde_json = "1.0.157"
 
 # rust-best-practices 2.5: deny clippy's default set, warn on pedantic and missing docs. CI
 # runs clippy with -D warnings, so every warning fails the build.
