@@ -41,7 +41,20 @@ this crate's.
 python3 -I scripts/iso4217.py list-one.xml > src/currency_table.rs
 ```
 
+## Installing
+
+The first alpha is a git tag; crates.io follows with the next one:
+
+```toml
+[dependencies]
+oxleaf-money = { git = "https://github.com/oxleaf/money", tag = "v0.1.0-alpha.1" }
+```
+
 ## Status
 
-Built inside `oxleaf/commerce` and kept free of its dependencies, so it can move to its
-own repository (`oxleaf/money`) as it is.
+Alpha. Built for [Oxleaf Commerce](https://github.com/oxleaf/commerce), which moved it here with
+its history; it depends on nothing of commerce. Its version line is its own.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).

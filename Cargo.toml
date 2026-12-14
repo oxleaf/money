@@ -1,24 +1,27 @@
 [package]
 name = "oxleaf-money"
 description = "Exact money for Rust: ISO 4217 currencies, i64 minor units, decimal rates and explicit rounding."
-version = "0.1.0"
+version = "0.1.0-alpha.1"
 edition = "2024"
 rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/oxleaf/money"
+keywords = ["money", "currency", "iso4217", "rounding", "decimal"]
+categories = ["finance", "data-structures"]
+# Published on crates.io from its second alpha; the first is a git tag (decided 2026-12-14).
 publish = false
-# Kept free of workspace inheritance and commerce dependencies, so the crate can move to
-# its own repository (oxleaf/money) as it is.
 
 [dependencies]
-rust_decimal = { version = "1", default-features = false, features = ["std", "serde-with-str"] }
-schemars = { version = "1", default-features = false, features = ["derive", "std"] }
-serde = { version = "1", features = ["derive"] }
-thiserror = "2"
+rust_decimal = { version = "1.43.0", default-features = false, features = ["std", "serde-with-str"] }
+schemars = { version = "1.2.3", default-features = false, features = ["derive", "std"] }
+serde = { version = "1.0.230", features = ["derive"] }
+thiserror = "2.0.21"
 
 [dev-dependencies]
-serde_json = "1"
+serde_json = "1.0.154"
 
-# The same lints as the workspace (rust-best-practices 2.5), kept here so the crate stays
-# free of workspace inheritance.
+# rust-best-practices 2.5: deny clippy's default set, warn on pedantic and missing docs. CI
+# runs clippy with -D warnings, so every warning fails the build.
 [lints.rust]
 missing_docs = "warn"
 
