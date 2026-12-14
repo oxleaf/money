@@ -1,15 +1,16 @@
 [package]
 name = "oxleaf-money"
 description = "Exact money for Rust: ISO 4217 currencies, i64 minor units, decimal rates and explicit rounding."
-version = "0.1.0-alpha.1"
+version = "0.1.0-alpha.2"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
 repository = "https://github.com/oxleaf/money"
 keywords = ["money", "currency", "iso4217", "rounding", "decimal"]
 categories = ["finance", "data-structures"]
-# Published on crates.io from its second alpha; the first is a git tag (decided 2026-12-14).
-publish = false
+# The published crate: the sources, the README and the license. Tests, scripts and the agent
+# setup stay in the repository.
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE", "CHANGELOG.md"]
 
 [dependencies]
 rust_decimal = { version = "1.43.0", default-features = false, features = ["std", "serde-with-str"] }
