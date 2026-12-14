@@ -1,4 +1,25 @@
-# oxleaf-money
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oxleaf/cms/main/docs/brand/oxleaf-logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/oxleaf/cms/main/docs/brand/oxleaf-logo.svg" alt="Oxleaf" width="260">
+  </picture>
+</p>
+
+<h3 align="center">Exact money for Rust.</h3>
+
+<p align="center">
+  <a href="https://oxleaf.dev">Website</a> ·
+  <a href="https://github.com/oxleaf/cms">Oxleaf CMS</a> ·
+  <a href="https://github.com/oxleaf/.github/blob/main/CONTRIBUTING.md">Contributing</a> ·
+  <a href="https://github.com/oxleaf/money/issues/new/choose">Report an issue</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oxleaf/money/actions/workflows/tests.yml"><img src="https://github.com/oxleaf/money/actions/workflows/tests.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-4A2416" alt="MIT license"></a>
+</p>
+
+## About oxleaf-money
 
 Exact money for Rust: ISO 4217 currencies, `i64` minor units, decimal rates and explicit
 rounding. No IO, no framework.
